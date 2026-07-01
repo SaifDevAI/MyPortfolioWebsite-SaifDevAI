@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Saif ur Rehman | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Style Sheet -->
+    <link rel="stylesheet" href="index.css?v=2">
+</head>
+<body class="dark-mode">
+    <!-- Glowing background blur elements -->
+    <div class="blob-bg blob-1"></div>
+    <div class="blob-bg blob-2"></div>
+    <div class="blob-bg blob-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="gradient-text">&lt;Saif.AI/&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link nav-btn">Get In Touch</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="nav-socials">
+                    <a href="https://github.com/SaifDevAI" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/msaifurrehman1" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:m.saif.rehman2006@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="about" class="section hero-section">
+            <div class="container hero-split-grid">
+                <!-- Designer Column -->
+                <div class="hero-col hero-designer">
+                    <h1 class="side-title">designer</h1>
+                    <p class="side-desc">UI/UX designer specializing in user research, wireframing, and custom design systems.</p>
+                </div>
+
+                <!-- Split Face Center -->
+                <div class="hero-col hero-center">
+                    <!-- Background brushstrokes for left side -->
+                    <div class="brushstrokes-bg">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10,80 Q50,120 90,80 T170,80" fill="none" stroke="rgba(139, 92, 246, 0.15)" stroke-width="20" stroke-linecap="round"/>
+                            <path d="M30,120 Q80,150 130,120 T180,120" fill="none" stroke="rgba(0, 240, 255, 0.15)" stroke-width="25" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <!-- Background code lines for right side -->
+                    <div class="code-lines-bg">
+                        <pre><code>&lt;html&gt;
+&lt;body&gt;
+  &lt;h1&gt;Saif&lt;/h1&gt;
+  &lt;p&gt;AI RAG&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </div>
+                    
+                    <div class="split-face-container">
+                        <!-- Left Half (Designer: Artistic CSS Portrait) -->
+                        <div class="face-half left-half">
+                            <div class="portrait-canvas">
+                                <div class="studio-bg"></div>
+                                <div class="portrait">
+                                    <div class="hair-base"></div>
+                                    <div class="neck-shadow"></div>
+                                    <div class="neck"></div>
+                                    <div class="face">
+                                        <div class="face-light"></div>
+                                        <div class="eyebrows">
+                                            <div class="brow left"></div>
+                                            <div class="brow right"></div>
+                                        </div>
+                                        <div class="eyes">
+                                            <div class="eye left"><div class="pupil"></div></div>
+                                            <div class="eye right"><div class="pupil"></div></div>
+                                        </div>
+                                        <div class="nose"></div>
+                                        <div class="mouth-smirk"></div>
+                                    </div>
+                                    <div class="hair-top">
+                                        <div class="lock l1"></div>
+                                        <div class="lock l2"></div>
+                                        <div class="lock l3"></div>
+                                        <div class="lock l4"></div>
+                                        <div class="lock l5"></div>
+                                    </div>
+                                    <div class="grey-undershirt"></div>
+                                    <div class="white-shirt">
+                                        <div class="collar left-side"></div>
+                                        <div class="collar right-side"></div>
+                                        <div class="shirt-fold"></div>
+                                    </div>
+                                    <div class="suit-jacket">
+                                        <div class="lapel left-lapel"></div>
+                                        <div class="lapel right-lapel"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="artistic-overlay"></div>
+                        </div>
+                        
+                        <!-- Right Half (Coder: Code CSS Portrait) -->
+                        <div class="face-half right-half">
+                            <div class="portrait-canvas">
+                                <div class="studio-bg"></div>
+                                <div class="portrait">
+                                    <div class="hair-base"></div>
+                                    <div class="neck-shadow"></div>
+                                    <div class="neck"></div>
+                                    <div class="face">
+                                        <div class="face-light"></div>
+                                        <div class="eyebrows">
+                                            <div class="brow left"></div>
+                                            <div class="brow right"></div>
+                                        </div>
+                                        <div class="eyes">
+                                            <div class="eye left"><div class="pupil"></div></div>
+                                            <div class="eye right"><div class="pupil"></div></div>
+                                        </div>
+                                        <div class="nose"></div>
+                                        <div class="mouth-smirk"></div>
+                                    </div>
+                                    <div class="hair-top">
+                                        <div class="lock l1"></div>
+                                        <div class="lock l2"></div>
+                                        <div class="lock l3"></div>
+                                        <div class="lock l4"></div>
+                                        <div class="lock l5"></div>
+                                    </div>
+                                    <div class="grey-undershirt"></div>
+                                    <div class="white-shirt">
+                                        <div class="collar left-side"></div>
+                                        <div class="collar right-side"></div>
+                                        <div class="shirt-fold"></div>
+                                    </div>
+                                    <div class="suit-jacket">
+                                        <div class="lapel left-lapel"></div>
+                                        <div class="lapel right-lapel"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="code-overlay"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Coder Column -->
+                <div class="hero-col hero-coder">
+                    <h1 class="side-title">&lt;coder&gt;</h1>
+                    <p class="side-desc">AI developer who writes clean, intelligent, and RAG-integrated backend code.</p>
+                </div>
+            </div>
+            
+            <!-- Hero Footer Content -->
+            <div class="container hero-footer">
+                <div class="hero-footer-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot"></span> Available for Junior AI Developer Roles
+                    </div>
+                    <div class="hero-subtitle">
+                        I build <span id="typewriter" class="typewriter-text"></span><span class="cursor">|</span>
+                    </div>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fa-solid fa-paper-plane"></i> Contact Me
+                        </a>
+                        <a href="#projects" class="btn btn-secondary">
+                            <i class="fa-solid fa-laptop-code"></i> View Projects
+                        </a>
+                        <a href="mailto:m.saif.rehman2006@gmail.com" class="btn btn-tertiary">
+                            <i class="fa-solid fa-envelope"></i> Email CV
+                        </a>
+                    </div>
+                    <div class="hero-contact-info">
+                        <span><i class="fa-solid fa-location-dot"></i> Islamabad, Pakistan</span>
+                        <span><i class="fa-solid fa-phone"></i> +92 310 7735262</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="12">0</h3>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="1">0</h3>
+                    <p class="stat-label">AI Internships</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="4">0</h3>
+                    <p class="stat-label">Semesters Completed</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="stat-number" data-target="4">0</h3>
+                    <p class="stat-label">Certificates Earned</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Timeline Section -->
+        <section id="experience" class="section experience-section">
+            <div class="container">
+                <h2 class="section-title text-center">Work & Professional Experience</h2>
+                <p class="section-subtitle text-center">Projects and roles where I've put my AI and engineering skills to work</p>
+                
+                <div class="timeline">
+                    <!-- Bricklix Internship -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Mar 2026 – May 2026</div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div class="timeline-company">
+                                    <h3>AI Intern</h3>
+                                    <span class="company-name">Bricklix</span>
+                                </div>
+                                <span class="tech-tag">React + WebRTC + LiveKit</span>
+                            </div>
+                            <h4 class="project-title">Real-Time AI Voice Agent</h4>
+                            <p class="experience-intro">Built a low-latency AI voice agent designed to handle patient calls, answer clinical questions, and schedule doctor appointments.</p>
+                            
+                            <button class="accordion-toggle" onclick="toggleAccordion(this)">
+                                <span>Show Key Achievements</span> <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <ul class="experience-list">
+                                    <li><strong>AI Voice Agent:</strong> Configured OpenAI GPT-4o-mini and LiveKit (WebRTC) to handle phone calls, answer queries, and coordinate scheduling.</li>
+                                    <li><strong>RAG Pipeline:</strong> Integrated clinic-specific documents to supply accurate knowledge responses without hallucination.</li>
+                                    <li><strong>Low Latency:</strong> Designed real-time streaming with intelligent interruption handling for natural conversations.</li>
+                                    <li><strong>Cal.com Scheduling:</strong> Implemented backend integrations using Supabase and Cal.com APIs to book patient slots.</li>
+                                    <li><strong>Monitoring Dashboard:</strong> Developed a React & Tailwind Web Console for admins to monitor calls, view analytics, and audit transcripts.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sonolynx Ultrasound Ecosystem -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Dec 2025 - Feb 2026</div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div class="timeline-company">
+                                    <h3>Clinical Workflow System</h3>
+                                    <span class="company-name">Sonolynx (SonuLynx-Ultrasound)</span>
+                                </div>
+                                <span class="tech-tag">Next.js + Supabase + HL7</span>
+                            </div>
+                            <h4 class="project-title">Enterprise Ultrasound Workflow System</h4>
+                            <p class="experience-intro">Created an automated findings engine and report generator to streamline ultrasound clinical workflows.</p>
+                            
+                            <button class="accordion-toggle" onclick="toggleAccordion(this)">
+                                <span>Show Key Achievements</span> <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <ul class="experience-list">
+                                    <li><strong>Cornerstone.js Viewer:</strong> Embedded web-based zero-footprint medical image viewer using DICOMweb for side-by-side diagnostic inspection.</li>
+                                    <li><strong>ACR TI-RADS Engine:</strong> Built clinical validation logic with deterministic thyroid scoring and AIUM-compliant measurements.</li>
+                                    <li><strong>Voice Dictation:</strong> Linked server-side Gladia API & OpenAI pipelines for live clinical transcript dictation and text extraction.</li>
+                                    <li><strong>Supabase Backend & security:</strong> Structured multi-tenant PostgreSQL with strict Row-Level Security (RLS) and immutable HIPAA audit logs.</li>
+                                    <li><strong>HL7 Transmission:</strong> Crafted an HL7 v2 message generator (ORU^R01 result transmission) to bridge hospital RIS and EHR systems.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sonolynx SaaS Marketing Portal -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Sep 2025 - Nov 2025</div>
+                        <div class="timeline-content card">
+                            <div class="timeline-header">
+                                <div class="timeline-company">
+                                    <h3>SaaS Marketing Portal</h3>
+                                    <span class="company-name">Sonolynx Portal</span>
+                                </div>
+                                <span class="tech-tag">Vite + TanStack Router</span>
+                            </div>
+                            <h4 class="project-title">B2B SaaS Portal & Marketing Demo</h4>
+                            <p class="experience-intro">Built a high-fidelity marketing site and interactive demo portal to promote SonuLabs' structured clinical platforms.</p>
+                            
+                            <button class="accordion-toggle" onclick="toggleAccordion(this)">
+                                <span>Show Key Achievements</span> <i class="fa-solid fa-chevron-down"></i>
+                            </button>
+                            <div class="accordion-content">
+                                <ul class="experience-list">
+                                    <li><strong>Framer Motion Timelines:</strong> Implemented interactive typewriter headings, workflow timelines, and animations.</li>
+                                    <li><strong>Dynamic Pricing Interface:</strong> Designed dynamic monthly/yearly billing switches detailing Free, Clinic, and Enterprise tiers.</li>
+                                    <li><strong>Recharts Dashboard:</strong> Built live subscription metrics and usage dashboards using TanStack Start server functions.</li>
+                                    <li><strong>Serverless Edge:</strong> Scaffolded Wrangler configuration for low-latency serverless edge hosting via Cloudflare Workers.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Grid Section -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <h2 class="section-title text-center">Academic & Core Projects</h2>
+                <p class="section-subtitle text-center">My technical implementations across Machine Learning, Natural Language Processing, and Software Engineering</p>
+
+                <!-- Filter Controls -->
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ai">AI & RAG</button>
+                    <button class="filter-btn" data-filter="ml">Machine Learning</button>
+                    <button class="filter-btn" data-filter="software">Software / OOP</button>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1: IDA -->
+                    <div class="project-card card" data-category="ai">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-file-pdf"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">AI & RAG</span>
+                            <h3>Intelligent Document Analyzer (IDA)</h3>
+                            <p>Developed a Python-based RAG tool for PDF parsing and extraction by integrating Gemini 2.5 Flash API with advanced chunking schemas.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Gemini API</span>
+                                <span>RAG</span>
+                                <span>Smart Chunking</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Seizure Detection -->
+                    <div class="project-card card" data-category="ml">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-wave-square"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Machine Learning</span>
+                            <h3>Epileptic Seizure Detection</h3>
+                            <p>Trained a classification model using Random Forest and KNN to detect epileptic seizures from EEG signals, emphasizing precision and recall.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Scikit-Learn</span>
+                                <span>EEG Data</span>
+                                <span>Random Forest</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: Sudoku Solver -->
+                    <div class="project-card card" data-category="software">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-table-cells"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Software / OOP</span>
+                            <h3>High-Performance Sudoku Solver</h3>
+                            <p>Built a Sudoku solver with backtracking algorithms using a C++ core integrated with a Python (Flask) backend and validation controls.</p>
+                            <div class="project-tags">
+                                <span>C++</span>
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>DSA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Twitter Sentiment -->
+                    <div class="project-card card" data-category="ml">
+                        <div class="project-img-placeholder">
+                            <i class="fa-brands fa-twitter"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Machine Learning</span>
+                            <h3>Twitter Sentiment Analysis</h3>
+                            <p>Built an NLP sentiment classifier using TF-IDF vectorization and Logistic Regression to categorize tweets into positive, negative, and neutral.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>NLP</span>
+                                <span>Scikit-Learn</span>
+                                <span>TF-IDF</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Smart Accident Response -->
+                    <div class="project-card card" data-category="ai">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-traffic-light"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">AI & Automation</span>
+                            <h3>Smart Traffic & Accident Control</h3>
+                            <p>Designed a simulation that detects road accidents and dynamically adjusts traffic light patterns to prioritize emergency vehicles.</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>Simulation</span>
+                                <span>Control Logic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: Emergency Dispatch -->
+                    <div class="project-card card" data-category="software">
+                        <div class="project-img-placeholder">
+                            <i class="fa-solid fa-truck-medical"></i>
+                            <div class="project-overlay">
+                                <a href="https://github.com/SaifDevAI" target="_blank" class="btn btn-icon"><i class="fa-brands fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                        <div class="project-details">
+                            <span class="project-category">Software / OOP</span>
+                            <h3>Emergency Response Dispatch System</h3>
+                            <p>Engineered an OOP dispatch simulator in C++ to process emergency requests and track responders using queues and graphs.</p>
+                            <div class="project-tags">
+                                <span>C++</span>
+                                <span>OOP</span>
+                                <span>Data Structures</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="container">
+                <h2 class="section-title text-center">My Skills & Toolset</h2>
+                <p class="section-subtitle text-center">The technologies, tools, and paradigms I specialize in</p>
+                
+                <div class="skills-grid-wrapper">
+                    <!-- AI & Automation -->
+                    <div class="skill-category-card card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-robot"></i>
+                            <h3>AI & RAG Automation</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Generative AI (LLMs)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>RAG Development</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>AI Workflow Automation (N8N)</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="skill-category-card card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>92%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="92%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>JavaScript / TypeScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>C++</span>
+                                    <span>78%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="78%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Web & Mobile Development -->
+                    <div class="skill-category-card card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-mobile-screen"></i>
+                            <h3>Web & App Development</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React & Next.js</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="88%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Android (Java & Kotlin)</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>WebRTC & LiveKit Integration</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="80%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data & UI Tools -->
+                    <div class="skill-category-card card">
+                        <div class="category-header">
+                            <i class="fa-solid fa-toolbox"></i>
+                            <h3>Databases & Visual Tools</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL / SQLite</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Supabase / Firebase Backend</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="82%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>UI/UX Designing (Figma)</span>
+                                    <span>78%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" style="width: 0%" data-width="78%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Certifications Section -->
+        <section id="education" class="section education-section">
+            <div class="container">
+                <h2 class="section-title text-center">Education & Certifications</h2>
+                <p class="section-subtitle text-center">My academic background and verified credentials</p>
+
+                <div class="education-grid">
+                    <!-- Air University -->
+                    <div class="education-card card">
+                        <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="edu-details">
+                            <span class="edu-duration">Sep 2024 - Present</span>
+                            <h3>BS in Artificial Intelligence</h3>
+                            <h4>Air University, Islamabad</h4>
+                            <p class="edu-notes">Currently in 4th Semester. Core coursework includes Machine Learning, NLP, Data Structures, Algorithms, RAG Systems, and AI automation.</p>
+                        </div>
+                    </div>
+
+                    <!-- APC Lahore -->
+                    <div class="education-card card">
+                        <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                        <div class="edu-details">
+                            <span class="edu-duration">Apr 2022 - June 2024</span>
+                            <h3>HSSC (Pre-Engineering)</h3>
+                            <h4>Army Public College, Lahore</h4>
+                            <p class="edu-notes">Completed Higher Secondary Certificate with focus on Mathematics, Physics, and Chemistry.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="section-sub-title text-center" style="margin-top: 4rem;">Professional Certificates</h3>
+                
+                <div class="certs-slider">
+                    <!-- Cert 1: LUMS -->
+                    <div class="cert-card card">
+                        <div class="cert-header">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="cert-provider">LUMS</span>
+                        </div>
+                        <h3>Fundamentals of Generative AI</h3>
+                        <p class="cert-desc">1-Month intensive course on Large Language Models, prompt design, and foundational Generative AI principles.</p>
+                    </div>
+
+                    <!-- Cert 2: NAVTTC -->
+                    <div class="cert-card card">
+                        <div class="cert-header">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="cert-provider">NAVTTC</span>
+                        </div>
+                        <h3>Android App Development</h3>
+                        <p class="cert-desc">3-Month hands-on course covering mobile app architecture using Java and Kotlin, focusing on layouts, storage, and networking.</p>
+                    </div>
+
+                    <!-- Cert 3: AKTI -->
+                    <div class="cert-card card">
+                        <div class="cert-header">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="cert-provider">AKTI Rawalpindi</span>
+                        </div>
+                        <h3>Generative AI Specialization</h3>
+                        <p class="cert-desc">3-Month certification course building RAG agents, API connectors, and model integrations.</p>
+                    </div>
+
+                    <!-- Cert 4: Air University -->
+                    <div class="cert-card card">
+                        <div class="cert-header">
+                            <i class="fa-solid fa-certificate"></i>
+                            <span class="cert-provider">Air University</span>
+                        </div>
+                        <h3>Intro to Artificial Intelligence</h3>
+                        <p class="cert-desc">6-Month course covering foundational heuristic search algorithms, knowledge representation, and basic machine learning systems.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container">
+                <h2 class="section-title text-center">Let's Connect</h2>
+                <p class="section-subtitle text-center">Have an opportunity, a project proposal, or just want to talk AI? Send a message!</p>
+
+                <div class="contact-grid">
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper card">
+                        <form id="contactForm" onsubmit="handleContactSubmit(event)">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" required placeholder="e.g. Saif ur Rehman">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" required placeholder="e.g. yourname@gmail.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" required placeholder="What is this regarding?">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                        
+                        <!-- Success Modal / Overlay -->
+                        <div class="success-overlay" id="successOverlay">
+                            <div class="success-modal">
+                                <i class="fa-regular fa-circle-check"></i>
+                                <h3>Message Sent Successfully!</h3>
+                                <p>Thank you for reaching out. I'll get back to you within 24 hours.</p>
+                                <button class="btn btn-primary" onclick="closeSuccessModal()">Close</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Details & History -->
+                    <div class="contact-details-wrapper">
+                        <div class="contact-card-info card">
+                            <h3>Contact Information</h3>
+                            <div class="info-item">
+                                <i class="fa-solid fa-envelope"></i>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:m.saif.rehman2006@gmail.com">m.saif.rehman2006@gmail.com</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <a href="tel:+923107735262">+92 310 7735262</a>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <div>
+                                    <h4>Location</h4>
+                                    <p>G6/4, Islamabad, Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Local message history (demonstrating interactive JS!) -->
+                        <div class="contact-card-info card" id="messageHistoryCard" style="display: none;">
+                            <h3>Sent Messages History (Local Storage)</h3>
+                            <div class="message-history-list" id="messageHistoryList">
+                                <!-- Appended dynamically -->
+                            </div>
+                            <button class="btn-clear-history" onclick="clearMessageHistory()">Clear History</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Muhammad Saif ur Rehman. All rights reserved.</p>
+            <p>Designed with AI & Visual Excellence. Built with HTML, Vanilla CSS & JS.</p>
+            <div class="footer-socials">
+                <a href="https://github.com/SaifDevAI" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://linkedin.com/in/msaifurrehman1" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button class="back-to-top" id="backToTopBtn" aria-label="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Script File -->
+    <script src="index.js?v=2"></script>
+</body>
+</html>
