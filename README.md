@@ -1,6 +1,6 @@
 # 🎨 Saif.AI - Split-Screen Developer & Designer Portfolio
 
-![Saif.AI Portfolio Mockup](assets/screenshot.png)
+![Saif.AI Portfolio Mockup](assets/live_screenshot.png)
 
 A premium, interactive personal portfolio website built for **Muhammad Saif ur Rehman**, an AI Engineer & UI/UX Developer. The website features a unique split-screen hero layout centered around an **asymmetric CSS art portrait**, mixing vector painting visuals (Design) with source code elements (Code).
 
